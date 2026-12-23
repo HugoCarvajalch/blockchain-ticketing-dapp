@@ -1,0 +1,13 @@
+{
+  "name": "blockchain-ticketing-dapp",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "develop": "truffle develop",
+    "test": "truffle test"
+  },
+  "devDependencies": {
+    "solc": "0.8.21",
+    "truffle": "5.11.5"
+  }
+}
