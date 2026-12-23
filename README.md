@@ -66,6 +66,12 @@ El detalle, con la prueba de cada control y los riesgos pendientes, está en [do
 
 Puedes comparar las dos versiones del contrato en el historial de commits.
 
+## Documentación
+
+- [Decisiones de seguridad](docs/security-decisions.md)
+- [Informe técnico](docs/technical-report.md)
+- [Plan de negocio](docs/business-plan.md): ejercicio académico
+
 ## Origen
 
 - **Versión original (abril de 2025):** proyecto del HND en Ciberseguridad.
